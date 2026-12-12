@@ -1,0 +1,77 @@
+{
+  "generator": "genova-new-project",
+  "generator_version": "1.2.0",
+  "generated_at": "2026-12-12",
+  "ai_model": "claude-sonnet-5-5",
+  "backfill": false,
+  "stack": [
+    "frontend"
+  ],
+  "spec_flow": "openspec",
+  "docker": false,
+  "hook": true,
+  "remote_provider": "github",
+  "decisions": {
+    "git": {
+      "status": "criado",
+      "branch_inicial": "main",
+      "develop": "pendente"
+    },
+    "gitignore": {
+      "status": "criado",
+      "blocos": [
+        "frontend",
+        "_common"
+      ]
+    },
+    "hook": {
+      "status": "criado"
+    },
+    "spec_flow": {
+      "status": "criado",
+      "valor": "openspec"
+    },
+    "stack": {
+      "status": "criado",
+      "valor": [
+        "frontend"
+      ]
+    },
+    "scaffold": {
+      "status": "criado",
+      "comando": "npx create-next-app@16.5.0",
+      "framework": "next",
+      "versao": "16.5.0"
+    },
+    "docker": {
+      "status": "ignorado"
+    },
+    "agents_md": {
+      "status": "criado"
+    },
+    "readme": {
+      "status": "criado"
+    },
+    "graphifyignore": {
+      "status": "criado",
+      "blocos": [
+        "frontend",
+        "_common"
+      ]
+    },
+    "graphify": {
+      "status": "criado",
+      "grafo_gerado": true
+    },
+    "commit_inicial": {
+      "status": "pendente"
+    },
+    "push": {
+      "status": "pendente"
+    },
+    "remote_provider": {
+      "status": "criado",
+      "provedor": "github"
+    }
+  }
+}

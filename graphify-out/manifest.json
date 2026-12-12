@@ -1,0 +1,72 @@
+{
+  "app/layout.tsx": {
+    "mtime": 1797071795.014844,
+    "ast_hash": "70f839ece80281c576701dc08f055685",
+    "semantic_hash": ""
+  },
+  "app/page.tsx": {
+    "mtime": 1797071795.0178473,
+    "ast_hash": "7960d56e7fc48ecd789e2fd32155fa90",
+    "semantic_hash": ""
+  },
+  "eslint.config.mjs": {
+    "mtime": 1797071794.9136806,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": ""
+  },
+  "next.config.ts": {
+    "mtime": 1797071806.446414,
+    "ast_hash": "59ace8843cd0f04a4328b2189aead87b",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1797071806.4474144,
+    "ast_hash": "9e530df2d3016cd165dd4081325340ce",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1797071806.446414,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1797071860.6906478,
+    "ast_hash": "6a2a808bd143ce0d44d3c76b7a05e258",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797071860.6321037,
+    "ast_hash": "2135c81430dad4a5b65487a32b23bc47",
+    "semantic_hash": ""
+  },
+  "openspec/config.yaml": {
+    "mtime": 1797071843.5382457,
+    "ast_hash": "500a0a16229f8fd0848dc7cff85d21e9",
+    "semantic_hash": ""
+  },
+  "public/file.svg": {
+    "mtime": 1797071794.9382915,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": ""
+  },
+  "public/globe.svg": {
+    "mtime": 1797071794.946781,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": ""
+  },
+  "public/next.svg": {
+    "mtime": 1797071794.9552236,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": ""
+  },
+  "public/vercel.svg": {
+    "mtime": 1797071794.9637868,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": ""
+  },
+  "public/window.svg": {
+    "mtime": 1797071794.970797,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  }
+}
