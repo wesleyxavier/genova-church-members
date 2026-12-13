@@ -1,13 +1,18 @@
-# Graph Report - genova-church-members  (2026-12-12)
+# Graph Report - members-app-foundation  (2026-12-13)
 
 ## Corpus Check
-- 8 files · ~1,533 words
+- 21 files · ~3,247 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 68 nodes · 61 edges · 11 communities (8 shown, 3 thin omitted)
+- 143 nodes · 127 edges · 19 communities (16 shown, 3 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `75c1d3ad`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - compilerOptions
@@ -20,18 +25,21 @@
 - tsconfig.json
 - eslint.config.mjs
 - next.config.ts
+- Proposal
+- Design
+- error.test.tsx
 
 ## God Nodes (most connected - your core abstractions)
 1. `compilerOptions` - 16 edges
-2. `genova-church-members — Instruções para Agentes de IA` - 8 edges
-3. `scripts` - 5 edges
-4. `genova-church-members` - 5 edges
-5. `paths` - 2 edges
-6. `geistSans` - 1 edges
-7. `geistMono` - 1 edges
-8. `metadata` - 1 edges
-9. `eslintConfig` - 1 edges
-10. `nextConfig` - 1 edges
+2. `Tasks` - 9 edges
+3. `genova-church-members — Instruções para Agentes de IA` - 8 edges
+4. `scripts` - 7 edges
+5. `genova-church-members` - 5 edges
+6. `Design` - 5 edges
+7. `Proposal` - 5 edges
+8. `ADDED Requirements` - 4 edges
+9. `ADDED Requirements` - 4 edges
+10. `Requirement: Escolha de tema` - 4 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -39,51 +47,65 @@
 ## Import Cycles
 - None detected.
 
-## Communities (11 total, 3 thin omitted)
+## Communities (19 total, 3 thin omitted)
 
 ### Community 0 - "compilerOptions"
-Cohesion: 0.12
-Nodes (17): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+9 more)
+Cohesion: 0.10
+Nodes (19): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+11 more)
 
 ### Community 1 - "devDependencies"
-Cohesion: 0.22
-Nodes (9): devDependencies, eslint, eslint-config-next, tailwindcss, @tailwindcss/turbopack, @types/node, @types/react, @types/react-dom (+1 more)
+Cohesion: 0.12
+Nodes (16): devDependencies, eslint, eslint-config-next, jsdom, @playwright/test, tailwindcss, @tailwindcss/turbopack, @testing-library/dom (+8 more)
 
 ### Community 2 - "genova-church-members — Instruções para Agentes de IA"
-Cohesion: 0.25
-Nodes (8): Comandos, Convenções, Fluxo de especificação, genova-church-members — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack
+Cohesion: 0.13
+Nodes (13): Comandos, Convenções, Fluxo de especificação, genova-church-members — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack e Arquitetura (+5 more)
 
 ### Community 3 - "package.json"
-Cohesion: 0.25
-Nodes (7): dependencies, next, react, react-dom, name, private, version
+Cohesion: 0.12
+Nodes (15): dependencies, genova-church-ui, next, react, react-dom, name, private, scripts (+7 more)
 
 ### Community 4 - "genova-church-members"
-Cohesion: 0.29
-Nodes (5): Como executar, genova-church-members, Objetivo, Regras de domínio, Stack
+Cohesion: 0.15
+Nodes (12): ADDED Requirements, Purpose, Requirement: Carregamento e falha, Requirement: Escolha de tema, Requirement: Navegação responsiva, Scenario: Armazenamento indisponível, Scenario: Automático segue o sistema, Scenario: Celular (+4 more)
 
 ### Community 5 - "layout.tsx"
-Cohesion: 0.40
-Nodes (3): geistMono, geistSans, metadata
+Cohesion: 0.33
+Nodes (4): alata, instrumentSans, metadata, navItems
 
 ### Community 6 - "scripts"
-Cohesion: 0.40
-Nodes (5): scripts, build, dev, lint, start
+Cohesion: 0.18
+Nodes (10): ADDED Requirements, Purpose, Requirement: App servido sob /members, Requirement: Independência de execução, Requirement: Página não encontrada, Scenario: Acesso à página inicial, Scenario: Arquivos sob o prefixo, Scenario: Caminho inexistente (+2 more)
+
+### Community 7 - "tsconfig.json"
+Cohesion: 0.20
+Nodes (9): 0. Branch, 1. Base de testes, 2. Hospedagem sob /members, 3. UI kit e layout, 4. Testes finais, 5. Pré-PR, 6. PR, Tasks (+1 more)
+
+### Community 11 - "Proposal"
+Cohesion: 0.25
+Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
+
+### Community 12 - "Design"
+Cohesion: 0.33
+Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ## Knowledge Gaps
-- **51 isolated node(s):** `geistSans`, `geistMono`, `metadata`, `eslintConfig`, `nextConfig` (+46 more)
+- **91 isolated node(s):** `alata`, `instrumentSans`, `metadata`, `navItems`, `eslintConfig` (+86 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `compilerOptions` connect `compilerOptions` to `tsconfig.json`?**
-  _High betweenness centrality (0.076) - this node is a cross-community bridge._
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
-- **Why does `scripts` connect `scripts` to `package.json`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
-- **What connects `geistSans`, `geistMono`, `metadata` to the rest of the system?**
-  _51 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+- **What connects `alata`, `instrumentSans`, `metadata` to the rest of the system?**
+  _91 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
-  _Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.1 - nodes in this community are weakly interconnected._
+- **Should `devDependencies` be split into smaller, more focused modules?**
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._
+- **Should `genova-church-members — Instruções para Agentes de IA` be split into smaller, more focused modules?**
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+- **Should `package.json` be split into smaller, more focused modules?**
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._

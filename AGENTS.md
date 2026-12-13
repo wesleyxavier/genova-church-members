@@ -7,18 +7,20 @@
 App **Members** da suíte Genova Church: cadastro de membros da IPB Jardim Alvorada, em substituição à planilha.
 Regras de negócio: PRD `../docs/prd/genova-church.md` (fora deste repositório), Specs 03 a 07. O PRD é a fonte da verdade; em conflito entre código e PRD, pergunte.
 
-## Stack
-Next.js 16.5.0 (App Router), React 19.3.1, TypeScript, Tailwind CSS 4.3.3, ESLint, npm.
-Planejado no PRD, ainda não configurado: Supabase (Postgres), Web Component `<genova-members-app>`, UI kit compartilhado.
+## Stack e Arquitetura
+Next.js 16.5.0 (App Router, `cacheComponents`, `basePath: "/members"`), React 19.3.1, TypeScript, Tailwind CSS 4.3.3, ESLint, `genova-church-ui#v0.1.0`, Vitest, Playwright, npm.
+Arquitetura: app Next.js independente servido em `/members` atrás de proxy reverso, sem Shell e sem Web Component.
+Planejado no PRD, ainda não configurado: Supabase (Postgres).
 
 ## Comandos
 | Ação | Comando |
 | ---- | ------- |
 | Instalar | `npm install` |
+| Dev | `npm run dev` (`/members`) |
 | Build | `npm run build` |
 | Lint | `npm run lint` |
-| Testes | A definir |
-| Executar | `npm run dev` |
+| Testes unitários | `npm test` |
+| Testes E2E | `npm run test:e2e` (executar `npm run build` antes) |
 
 ## Regras de operação
 1. **Regra Zero:** nunca presuma. Requisito ambíguo vira pergunta curta ao usuário.
@@ -30,8 +32,9 @@ Planejado no PRD, ainda não configurado: Supabase (Postgres), Web Component `<g
 OpenSpec (`openspec/`).
 
 ## Convenções
-- Next.js 16 tem mudanças incompatíveis com versões anteriores: consulte `node_modules/next/dist/docs/` antes de escrever código.
-- Paleta e medidas do UI kit: §3 do PRD base.
+- Next.js 16 tem mudanças incompatíveis com versões anteriores: consulte `node_modules/next/dist/docs/` antes de escrever código (ex.: `app/error.tsx` recebe `retry` em vez de `reset`).
+- `basePath: "/members"` fixo em `next.config.ts`; assets locais via `<Image>` precisam do prefixo `/members/` ou import estático.
+- Paleta, layout e tema (`genova-theme`) vêm de `genova-church-ui#v0.1.0` (`tokens.css`, `AppLayout`, `ThemeScript`, `ThemeSelector`, `LoadingScreen`, `Button`).
 
 ## Restrições
 - Só este app grava no schema `members`; a regra é garantida pelo banco.

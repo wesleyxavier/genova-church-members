@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  basePath: "/members",
   cacheComponents: true,
   partialPrefetching: true,
+  transpilePackages: ["genova-church-ui"],
   turbopack: {
     rules: {
       "*.css": {
