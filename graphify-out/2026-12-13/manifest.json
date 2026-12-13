@@ -35,8 +35,8 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797182825.7024717,
-    "ast_hash": "f22d2e61638cee31d818947e873a00b9",
+    "mtime": 1797183118.7034757,
+    "ast_hash": "3b9b1abc38640910e5da95d513ff7e15",
     "semantic_hash": ""
   },
   "openspec/config.yaml": {
@@ -110,8 +110,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/members-app-foundation/tasks.md": {
-    "mtime": 1797183091.7036996,
-    "ast_hash": "6a806bdaab7519ef56a253be08a66735",
+    "mtime": 1797183388.790393,
+    "ast_hash": "f4ebecf47abab1dff35001de43f29b41",
     "semantic_hash": ""
   }
 }

@@ -1,16 +1,16 @@
-# Graph Report - members-app-foundation  (2026-12-13)
+# Graph Report - genova-church-members  (2026-12-13)
 
 ## Corpus Check
-- 21 files · ~3,247 words
+- 23 files · ~3,721 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 143 nodes · 127 edges · 19 communities (16 shown, 3 thin omitted)
+- 167 nodes · 149 edges · 21 communities (18 shown, 3 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `75c1d3ad`
+- Built from commit: `f044189c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,6 +28,8 @@
 - Proposal
 - Design
 - error.test.tsx
+- Proposal
+- Design
 
 ## God Nodes (most connected - your core abstractions)
 1. `compilerOptions` - 16 edges
@@ -47,7 +49,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (19 total, 3 thin omitted)
+## Communities (21 total, 3 thin omitted)
 
 ### Community 0 - "compilerOptions"
 Cohesion: 0.10
@@ -74,23 +76,31 @@ Cohesion: 0.33
 Nodes (4): alata, instrumentSans, metadata, navItems
 
 ### Community 6 - "scripts"
+Cohesion: 0.15
+Nodes (12): app-layout Specification, Purpose, Requirement: Carregamento e falha, Requirement: Escolha de tema, Requirement: Navegação responsiva, Requirements, Scenario: Armazenamento indisponível, Scenario: Automático segue o sistema (+4 more)
+
+### Community 7 - "tsconfig.json"
 Cohesion: 0.18
 Nodes (10): ADDED Requirements, Purpose, Requirement: App servido sob /members, Requirement: Independência de execução, Requirement: Página não encontrada, Scenario: Acesso à página inicial, Scenario: Arquivos sob o prefixo, Scenario: Caminho inexistente (+2 more)
 
-### Community 7 - "tsconfig.json"
+### Community 11 - "Proposal"
+Cohesion: 0.18
+Nodes (10): app-hosting Specification, Purpose, Requirement: App servido sob /members, Requirement: Independência de execução, Requirement: Página não encontrada, Requirements, Scenario: Acesso à página inicial, Scenario: Arquivos sob o prefixo (+2 more)
+
+### Community 12 - "Design"
 Cohesion: 0.20
 Nodes (9): 0. Branch, 1. Base de testes, 2. Hospedagem sob /members, 3. UI kit e layout, 4. Testes finais, 5. Pré-PR, 6. PR, Tasks (+1 more)
 
-### Community 11 - "Proposal"
+### Community 19 - "Proposal"
 Cohesion: 0.25
 Nodes (7): Capabilities, Impact, Modified Capabilities, New Capabilities, Proposal, What Changes, Why
 
-### Community 12 - "Design"
+### Community 20 - "Design"
 Cohesion: 0.33
 Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 
 ## Knowledge Gaps
-- **91 isolated node(s):** `alata`, `instrumentSans`, `metadata`, `navItems`, `eslintConfig` (+86 more)
+- **103 isolated node(s):** `alata`, `instrumentSans`, `metadata`, `navItems`, `eslintConfig` (+98 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **3 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -98,9 +108,9 @@ Nodes (5): Context, Decisions, Design, Goals / Non-Goals, Risks / Trade-offs
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.034) - this node is a cross-community bridge._
+  _High betweenness centrality (0.025) - this node is a cross-community bridge._
 - **What connects `alata`, `instrumentSans`, `metadata` to the rest of the system?**
-  _91 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _103 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.1 - nodes in this community are weakly interconnected._
 - **Should `devDependencies` be split into smaller, more focused modules?**
