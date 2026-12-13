@@ -61,3 +61,5 @@ pnpm-debug.log*
 
 worktrees/
 graphify-out/cache/
+playwright-report/
+test-results/

@@ -9,5 +9,13 @@
   "7": "tsconfig.json",
   "8": "page.tsx",
   "9": "eslint.config.mjs",
-  "10": "next.config.ts"
+  "10": "next.config.ts",
+  "11": "Proposal",
+  "12": "Design",
+  "13": "foundation.spec.ts",
+  "14": "error.test.tsx",
+  "15": "not-found.tsx",
+  "16": "playwright.config.ts",
+  "17": "smoke.test.ts",
+  "18": "vitest.config.mts"
 }

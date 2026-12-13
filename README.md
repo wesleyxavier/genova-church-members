@@ -7,10 +7,12 @@ Substituir a planilha de membros por um app, com todos os registros importados.
 
 Recorte do MVP: cadastrar, editar, desativar, listar, buscar e importar membros; aniversariantes; exportar lista (nome + e-mail).
 
-## Stack
-Next.js 16.5.0 (App Router), React 19.3.1, TypeScript, Tailwind CSS 4.3.3, ESLint, npm.
+## Stack e Arquitetura
+Next.js 16.5.0 (App Router, `cacheComponents`, `basePath: "/members"`), React 19.3.1, TypeScript, Tailwind CSS 4.3.3, ESLint, `genova-church-ui#v0.1.0`, Vitest + Testing Library e Playwright.
 
-Planejado no PRD, ainda não configurado: Supabase (Postgres) e exposição como Web Component `<genova-members-app>`, montado pelo `genova-church-shell`.
+Cada app da suíte Genova Church é um app Next.js independente atrás de proxy reverso, sem Shell e sem Web Component. O tema fica na chave `genova-theme` (`localStorage`) e é compartilhado entre apps na mesma origem.
+
+Planejado no PRD, ainda não configurado: Supabase (Postgres).
 
 ## Como executar
 ```bash
@@ -18,7 +20,14 @@ npm install
 npm run dev
 ```
 
-Build: `npm run build`. Lint: `npm run lint`. Testes: A definir.
+Acesse `http://localhost:3000/members`.
+
+| Ação | Comando |
+| ---- | ------- |
+| Build | `npm run build` |
+| Lint | `npm run lint` |
+| Testes unitários | `npm test` |
+| Testes E2E (requer `npm run build` prévio) | `npm run test:e2e` |
 
 ## Regras de domínio
 - Membro nunca é apagado: é desativado e pode ser reativado.
